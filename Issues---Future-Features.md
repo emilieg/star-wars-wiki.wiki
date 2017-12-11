@@ -1,4 +1,4 @@
-****Welcome to the star-wars-wiki wiki!
+# Welcome to the star-wars-wiki wiki!
 
 ## What is this project?
 This project a mini SPA to look up and search Star Wars characters using the https://swapi.co/ API. 
